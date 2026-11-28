@@ -563,20 +563,6 @@ function setupInteractions() {
   function obter_horario_funcionamento_santo_andre(properties) {
     return properties.DSC_HORARIO;
   }
-
-  function obter_horario_funcionamento_sampa(properties) {
-    const categoria = properties.cd_tipo_categoria;
-    if (typeof categoria !== "string" || categoria.trim() === "") return null;
-
-    if (categoria === "T") {
-      return "Tradicional - 8h às 14h ☀";
-    } else if (categoria === "N") {
-      return "Noturna - 16h às 21h 🦉";
-    } else if (categoria === "O") {
-      return "🌱 Orgânica - 8h às 14h";
-    }
-    return null;
-  }
   
   const obter_horario_funcionamento = obter_horario_funcionamento_santo_andre;
 
