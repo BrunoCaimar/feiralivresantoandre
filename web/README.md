@@ -13,7 +13,7 @@ conexão com a internet.
 - `styles.css`: estilos da interface.
 - `feira_livre.js`: código JavaScript da aplicação.
 - `data/equipamento_feira_livre.geojson`: dados das feiras exibidos no mapa.
-- `data/municipio_sao_paulo.geojson`: polígono do município de Santo André,
+- `data/municipio_santo_andre.geojson`: polígono do município de Santo André,
   obtido da [API de malhas municipais do IBGE](https://servicodados.ibge.gov.br/api/v3/malhas/municipios/3547809?formato=application%2Fvnd.geo%2Bjson&qualidade=maxima&projecao=4674)
   (código 3547809).
 - `images/`: imagens usadas pela aplicação.
