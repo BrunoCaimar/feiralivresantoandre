@@ -20,7 +20,7 @@ Aplicação web para visualizar a localização das feiras livres na cidade de S
 - **Frontend:** HTML5, CSS3 e JavaScript com módulos ES, sem framework de
   interface.
 - **Mapa:** MapLibre GL JS 6.16.0 e dados GeoJSON.
-- **Dados:** camada de feiras livres do GeoSampa, em coordenadas WGS84
+- **Dados:** feiras livres da CRAISA, em coordenadas WGS84
   (`EPSG:4326`).
 - **Scripts de dados:** Python 3.14 ou superior, `requests` e `geopandas`.
 - **Qualidade de código:** Ruff para Python; ESLint e Prettier para o frontend.
@@ -85,7 +85,7 @@ uv sync
 uv run obter_dados_feiras_livres.py
 ```
 
-O script consulta o GeoSampa, solicita os dados no formato GeoJSON e no sistema
+O script consulta a fonte CRAISA, solicita os dados no formato GeoJSON e no
 WGS84, salva o resultado em `scripts/data/` e o copia para `web/data/`. A
 requisição tem timeout de 30 segundos; respostas HTTP com erro interrompem a
 execução.
@@ -123,11 +123,10 @@ e condições de licença dos dados descritas abaixo.
 
 ## Dados e licenças
 
-Os dados das feiras livres são obtidos do portal de dados abertos da Prefeitura
-do Município de Santo André, por meio do
-[GeoSampa](https://metadados.geosampa.prefeitura.sp.gov.br/geonetwork/srv/por/catalog.search#/metadata/bd6e68ad-aba4-4841-af4d-e1c6dfc1057f),
-e estão licenciados sob
-[Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
+Os dados das feiras livres são obtidos da
+[CRAI-SA](https://www.craisa.com.br/feiras-livres/), da Prefeitura do Município
+de Santo André. As condições de uso da fonte devem ser consultadas diretamente
+no portal da CRAISA.
 
 O código da aplicação é distribuído sob a
 [GNU Affero General Public License, versão 3 (AGPL-3.0)](LICENSE). Consulte os

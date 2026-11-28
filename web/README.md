@@ -47,7 +47,7 @@ geográfica.
 - **MapTiler:** estilo e mapas de base.
 - **OpenRouteService:** cálculo de trajetos a pé.
 - **Google Maps:** abertura de rotas externas.
-- **GeoSampa:** fonte dos dados abertos das feiras livres.
+- **CRAI-SA:** fonte dos dados das feiras livres.
 - **unpkg:** distribuição do MapLibre GL JS e de seus estilos.
 - **GitHub:** repositório, favicon e imagens de marcadores carregados externamente.
 

@@ -41,7 +41,10 @@ uv run ruff check .
 
 ### Obtendo os dados das feiras livres
 
-O script `obter_dados_feiras_livres.py` obtém os dados das feiras livres disponibilizados pela API do GeoSampa. Isso é feito por meio de uma requisição HTTP, solicitando apenas os dados de feiras livres no formato GeoJSON e no sistema de coordenadas WGS84.
+O script `obter_dados_feiras_livres.py` obtém os dados das feiras livres da
+[CRAI-SA](https://www.craisa.com.br/feiras-livres/), da Prefeitura de Santo
+André. Isso é feito por meio de uma requisição HTTP, solicitando apenas os dados
+de feiras livres no formato GeoJSON e no sistema de coordenadas WGS84.
 
 O timeout dessa requisição está definido em 30 segundos. Respostas HTTP com erro interrompem a execução. Os dados são salvos em um arquivo chamado `equipamento_feira_livre.geojson` na pasta `scripts/data`. Depois, esse mesmo arquivo é copiado para a pasta `web/data`, para uso pela aplicação web.
 O script mantém apenas as propriedades usadas pela aplicação e grava o GeoJSON sem espaços de formatação desnecessários, reduzindo o tamanho dos arquivos.
@@ -50,10 +53,10 @@ O script mantém apenas as propriedades usadas pela aplicação e grava o GeoJSO
 
 O arquivo `config.py` centraliza os valores utilizados pelo script de obtenção dos dados:
 
-- `url_geosampa_download`: endereço do serviço de download do GeoSampa, que
+- `url_geosampa_download`: endereço do serviço de download da fonte, que
   recebe a requisição HTTP.
-- `url_geosampa_geoserver`: endereço do GeoServer usado na solicitação WFS.
-- `feira_livre_layer_id`: identificador da camada de feiras livres no GeoSampa.
+- `url_geosampa_geoserver`: endereço do serviço usado na solicitação WFS.
+- `feira_livre_layer_id`: identificador da camada de feiras livres na fonte.
 - `output_srid_wgs84`: sistema de coordenadas solicitado; atualmente `EPSG:4326`
   (WGS84).
 - `nome_arquivo_saida`: nome do arquivo GeoJSON gerado.
