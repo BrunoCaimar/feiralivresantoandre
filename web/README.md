@@ -14,8 +14,8 @@ conexão com a internet.
 - `feira_livre.js`: código JavaScript da aplicação.
 - `data/equipamento_feira_livre.geojson`: dados das feiras exibidos no mapa.
 - `data/municipio_sao_paulo.geojson`: polígono do município de Santo André,
-  obtido da [API de malhas municipais do IBGE](https://servicodados.ibge.gov.br/api/v3/malhas/municipios/3550308?formato=application%2Fvnd.geo%2Bjson&qualidade=maxima&projecao=4674)
-  (código 3550308).
+  obtido da [API de malhas municipais do IBGE](https://servicodados.ibge.gov.br/api/v3/malhas/municipios/3547809?formato=application%2Fvnd.geo%2Bjson&qualidade=maxima&projecao=4674)
+  (código 3547809).
 - `images/`: imagens usadas pela aplicação.
 - `images/pwa-192.png`, `images/pwa-512.png` e `images/pwa-512-maskable.png`:
   ícones da aplicação instalada.
@@ -37,7 +37,7 @@ Os dados GeoJSON são obtidos pelo script em `scripts/` e copiados para `web/dat
 
 Os ícones de instalação combinam o contorno do município de Santo André,
 baseado na malha territorial do
-[IBGE](https://servicodados.ibge.gov.br/api/v3/malhas/municipios/3550308?formato=application%2Fvnd.geo%2Bjson&qualidade=maxima&projecao=4674),
+[IBGE](https://servicodados.ibge.gov.br/api/v3/malhas/municipios/3547809?formato=application%2Fvnd.geo%2Bjson&qualidade=maxima&projecao=4674),
 com a barraca da feira. A composição e os arquivos dos ícones foram gerados
 pelo [GitHub Copilot](https://github.com/features/copilot), com base nessa fonte
 geográfica.

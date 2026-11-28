@@ -1,0 +1,1970 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-2208",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.49410069, -23.6916072],
+          [-46.49443519, -23.69207357]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 69,
+        "DSC_LOGRADOURO": "Rua Ronald Carvalho",
+        "BAIRRO": "Condomínio Maracanã",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Domingo",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 19,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 82
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-2207",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.49611581, -23.74018802],
+          [-46.49692668, -23.74070128]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 68,
+        "DSC_LOGRADOURO": "Rua Rio Corumbiara",
+        "BAIRRO": "Miami Riviera",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Domingo",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 19,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 89
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-2206",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.50684087, -23.64705931],
+          [-46.50692855, -23.64716937]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 78,
+        "DSC_LOGRADOURO": "Rua Piracanjuba",
+        "BAIRRO": "Parque Jaçatuba",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Domingo",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 4,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 17
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-2205",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.56136461, -23.64809817],
+          [-46.56071288, -23.64776291],
+          [-46.56063228, -23.6477373],
+          [-46.56052606, -23.6477278],
+          [-46.5603627, -23.64773737],
+          [-46.56023679, -23.64775977],
+          [-46.56011682, -23.64780061],
+          [-46.56004015, -23.64786478],
+          [-46.55999803, -23.64790974]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 77,
+        "DSC_LOGRADOURO": "Rua Mamede Rocha",
+        "BAIRRO": "Vila Palmares",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Domingo",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 38,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 26
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-2204",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [-46.51498343, -23.68951808],
+            [-46.51437619, -23.68992101]
+          ],
+          [
+            [-46.51359956, -23.68901631],
+            [-46.5147717, -23.69038319]
+          ]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 76,
+        "DSC_LOGRADOURO": "Rua Bororé",
+        "BAIRRO": "Jardim do Estádio",
+        "DSC_OBSERVACAO": "Abrange divisa com o bairro Vila Junqueira",
+        "DSC_DIA": "Domingo",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 69,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 63
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-2203",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.52596931, -23.63344101],
+          [-46.52491241, -23.63354652]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 66,
+        "DSC_LOGRADOURO": "Rua Itália",
+        "BAIRRO": "Parque das Nações",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Domingo",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 23,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-2202",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.50613541, -23.69848037],
+          [-46.50599101, -23.69939719],
+          [-46.50584305, -23.70000494],
+          [-46.50499309, -23.70356787]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 60,
+        "DSC_LOGRADOURO": "Av. Cap. Mário Toledo Camargo",
+        "BAIRRO": "Vila Luzita",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Domingo",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 104,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 66
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-2201",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.53746088, -23.62164642],
+          [-46.53818347, -23.61943988]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 61,
+        "DSC_LOGRADOURO": "Av. Utinga",
+        "BAIRRO": "Vila Metalúrgica",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Domingo",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 67,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-2200",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [-46.54691152, -23.6571808],
+            [-46.54692451, -23.65701275],
+            [-46.54689204, -23.65690121],
+            [-46.54681086, -23.65680305],
+            [-46.54632701, -23.65630261],
+            [-46.54613542, -23.65612414],
+            [-46.54606479, -23.65607209],
+            [-46.54594789, -23.65603194],
+            [-46.54577091, -23.65602153],
+            [-46.54543807, -23.65601409],
+            [-46.54524485, -23.65597988],
+            [-46.5451629, -23.65596467]
+          ],
+          [
+            [-46.54428439, -23.65549462],
+            [-46.54487076, -23.65581502],
+            [-46.5451629, -23.65596467]
+          ]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 75,
+        "DSC_LOGRADOURO": "Rua Ubatuba",
+        "BAIRRO": "Vila Guiomar",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Domingo",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 101,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 30
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21ff",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.52681656, -23.67876086],
+          [-46.52705755, -23.67950349],
+          [-46.52712526, -23.67977626],
+          [-46.52731092, -23.68057096]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 63,
+        "DSC_LOGRADOURO": "Rua Javri",
+        "BAIRRO": "Vila Alzira",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Domingo",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 49,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 48
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21fe",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.49907105, -23.62809718],
+          [-46.49870807, -23.62936683],
+          [-46.49840125, -23.63046949],
+          [-46.49794592, -23.63212938]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 62,
+        "DSC_LOGRADOURO": "Rua Fenícia",
+        "BAIRRO": "Parque Novo Oratório",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Domingo",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 83,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21fd",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.48045101, -23.73401877],
+          [-46.48127156, -23.73425396]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 70,
+        "DSC_LOGRADOURO": "Rua Guariba",
+        "BAIRRO": "Recreio da Borda do Campo",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Domingo",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 14,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21fc",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.51395729, -23.64375301],
+          [-46.51425806, -23.64328932],
+          [-46.51438863, -23.6429985],
+          [-46.51443634, -23.64286962],
+          [-46.51443155, -23.64269091],
+          [-46.51436626, -23.64248005],
+          [-46.51431873, -23.64238735]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 65,
+        "DSC_LOGRADOURO": "Rua Anhembi",
+        "BAIRRO": "Vila Curuçá",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Domingo",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 22,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 16
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21fb",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.5032816, -23.66938713],
+          [-46.50370254, -23.66894911],
+          [-46.50447866, -23.66853142],
+          [-46.50467666, -23.66835117],
+          [-46.5056026, -23.66692743],
+          [-46.50592156, -23.66660334],
+          [-46.50595981, -23.66656136]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 59,
+        "DSC_LOGRADOURO": "Av. Pedro Américo",
+        "BAIRRO": "Vila Homero Thon",
+        "DSC_OBSERVACAO": "Abrange divisa com o bairro Vila América",
+        "DSC_DIA": "Domingo",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 44,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 58
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21fa",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.4902665, -23.62823299],
+          [-46.4920299, -23.62759116]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 17,
+        "DSC_LOGRADOURO": "Rua Genebra",
+        "BAIRRO": "Jardim Ana Maria",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quarta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 48,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21f9",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.50884558, -23.68503161],
+          [-46.50854695, -23.68615549],
+          [-46.50849961, -23.68644954],
+          [-46.50847572, -23.6868055]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 13,
+        "DSC_LOGRADOURO": "Rua Paulo de Novaes",
+        "BAIRRO": "Vila Vitória",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quarta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 54,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 61
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21f8",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.53719731, -23.66804133],
+          [-46.53914901, -23.66541774]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 16,
+        "DSC_LOGRADOURO": "Rua Duque De Caxias",
+        "BAIRRO": "Jardim Bela Vista",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quarta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 69,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 35
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21f7",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.52950671, -23.63926608],
+          [-46.53030125, -23.6377391],
+          [-46.53052585, -23.63609802]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 15,
+        "DSC_LOGRADOURO": "Rua Porto Seguro",
+        "BAIRRO": "Santa Terezinha",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quarta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 88,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21f6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.51927889, -23.67817765],
+          [-46.51919774, -23.67935628],
+          [-46.51915124, -23.68015152],
+          [-46.51912484, -23.68102045]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 14,
+        "DSC_LOGRADOURO": "Rua Cel. Seabra",
+        "BAIRRO": "Vila Helena",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quarta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 41,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 56
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21f5",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.50111406, -23.71209306],
+          [-46.50114956, -23.7121758],
+          [-46.50124495, -23.71234326],
+          [-46.50133563, -23.71245463],
+          [-46.50158494, -23.71257943],
+          [-46.50302437, -23.71313937]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 71,
+        "DSC_LOGRADOURO": "Rua Inconfidência Mineira",
+        "BAIRRO": "Jardim Vila Rica",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quarta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 50,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 71
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21f4",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.55181636, -23.6781618],
+          [-46.55199267, -23.67520411]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 19,
+        "DSC_LOGRADOURO": "Rua Felício Pedroso",
+        "BAIRRO": "Jardim Bom Pastor",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quarta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 70,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 39
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21f3",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.51979287, -23.61852483],
+          [-46.52006115, -23.61960356]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 18,
+        "DSC_LOGRADOURO": "Rua Afranio Peixoto",
+        "BAIRRO": "Jardim Utinga",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quarta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 31,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21f2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.52336029, -23.62984506],
+          [-46.52308515, -23.6295821],
+          [-46.52280465, -23.62920694]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 20,
+        "DSC_LOGRADOURO": "Rua Alexandreta",
+        "BAIRRO": "Jardim Santo Antônio",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quarta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 3,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21f1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.49112286, -23.64682692],
+          [-46.4905759, -23.64515587]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 22,
+        "DSC_LOGRADOURO": "Rua Numidia",
+        "BAIRRO": "Parque Capuava",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quarta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 24,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21f0",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.52808197, -23.6705393],
+          [-46.526222, -23.66954363]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 27,
+        "DSC_LOGRADOURO": "Rua Jose Bonifácio",
+        "BAIRRO": "Vila Assunção",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quinta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 52,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 46
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21ef",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [-46.53688067, -23.65269832],
+            [-46.53641955, -23.65247821]
+          ],
+          [
+            [-46.53641955, -23.65247821],
+            [-46.53641955, -23.65247821],
+            [-46.53651697, -23.65231758]
+          ],
+          [
+            [-46.53641955, -23.65247821],
+            [-46.53641955, -23.65247821],
+            [-46.53557688, -23.65204542]
+          ],
+          [
+            [-46.5359226, -23.65333788],
+            [-46.53641955, -23.65247821]
+          ]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 28,
+        "DSC_LOGRADOURO": "Rua Pe. Manoel de Paiva",
+        "BAIRRO": "Jardim",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quinta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 68,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 32
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21ee",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [-46.48703544, -23.66914744],
+            [-46.48703544, -23.66914717],
+            [-46.48570242, -23.66818193]
+          ],
+          [
+            [-46.48554432, -23.66893135],
+            [-46.48654659, -23.66964567],
+            [-46.48677106, -23.66972016]
+          ]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 32,
+        "DSC_LOGRADOURO": "Rua Praça das Crianças ( Rua Raul Bop e Rua Arnaldo Dell'Antônia)",
+        "BAIRRO": "Parque Marajoara",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quinta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 58,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 73
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21ed",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.50062629, -23.69760824],
+          [-46.50048189, -23.69746822],
+          [-46.50043033, -23.69743647],
+          [-46.50038428, -23.69741458],
+          [-46.50032757, -23.69740273],
+          [-46.50019525, -23.69737672],
+          [-46.50008993, -23.69735541],
+          [-46.49998186, -23.69732917],
+          [-46.49984651, -23.69727342],
+          [-46.49980321, -23.69725647],
+          [-46.49974632, -23.69722973]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 35,
+        "DSC_LOGRADOURO": "Rua Champolion",
+        "BAIRRO": "Vila Suíça",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quinta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 20,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 80
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21ec",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.50126596, -23.67038804],
+          [-46.49986955, -23.67155028]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 26,
+        "DSC_LOGRADOURO": "Rua Conde de Sarzedas",
+        "BAIRRO": "Vila Guarani",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quinta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 49,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 74
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21eb",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.51064282, -23.70382898],
+          [-46.50917797, -23.70367068],
+          [-46.50862878, -23.70300006]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 31,
+        "DSC_LOGRADOURO": "Rua Sagres",
+        "BAIRRO": "Vila Luzita",
+        "DSC_OBSERVACAO": "Abrange divisa com o bairro Jardim Guarará",
+        "DSC_DIA": "Quinta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 61,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 66
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21ea",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.51400265, -23.63212747],
+          [-46.51592722, -23.63251138]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 29,
+        "DSC_LOGRADOURO": "Rua Luxemburgo",
+        "BAIRRO": "Vila Francisco Matarazzo",
+        "DSC_OBSERVACAO": "Abrange divisa com o bairro Vila Lucinda",
+        "DSC_DIA": "Quinta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 33,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21e9",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.52206172, -23.64213323],
+          [-46.52033734, -23.64287407]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 30,
+        "DSC_LOGRADOURO": "Rua Arujá",
+        "BAIRRO": "Vila Curuçá",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quinta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 39,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 16
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21e8",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.54395307, -23.6660159],
+          [-46.54569834, -23.66438286]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 33,
+        "DSC_LOGRADOURO": "Rua Adolfo Laves",
+        "BAIRRO": "Vila Valparaíso",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quinta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 46,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 37
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21e7",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.5522406, -23.6471641],
+          [-46.55320825, -23.64765306]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 34,
+        "DSC_LOGRADOURO": "Rua Alice Costa",
+        "BAIRRO": "Santa Maria",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quinta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 16,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 25
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21e6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.53461887, -23.67766705],
+          [-46.53452538, -23.67742275],
+          [-46.53431508, -23.67687872],
+          [-46.53414386, -23.67644678],
+          [-46.53395401, -23.67592922],
+          [-46.53355473, -23.67494068],
+          [-46.5333963, -23.67452484]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 45,
+        "DSC_LOGRADOURO": "Rua Jabaquara",
+        "BAIRRO": "Paraíso",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sábado",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 60,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 45
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21e5",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.5377806, -23.66311215],
+          [-46.53772399, -23.66298126],
+          [-46.53697971, -23.66109355]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 73,
+        "DSC_LOGRADOURO": "Rua Kowarick",
+        "BAIRRO": "Jardim Bela Vista",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sábado",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 48,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 35
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21e4",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.51758004, -23.67402088],
+          [-46.51690386, -23.67128189],
+          [-46.51674404, -23.67052284],
+          [-46.51672712, -23.67036532],
+          [-46.51675203, -23.66946997]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 47,
+        "DSC_LOGRADOURO": "Av. Firestone",
+        "BAIRRO": "Vila Pires",
+        "DSC_OBSERVACAO": "Abrange divisa com o bairro Silveira",
+        "DSC_DIA": "Sábado",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 105,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21e3",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.51695927, -23.71030919],
+          [-46.51698814, -23.71038618],
+          [-46.51698873, -23.71043769],
+          [-46.51697047, -23.71053298],
+          [-46.51688223, -23.71090436]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 57,
+        "DSC_LOGRADOURO": "Rua Holambra",
+        "BAIRRO": "Sítio dos Vianas",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sábado",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 14,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 68
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21e2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.53056255, -23.69891391],
+          [-46.53091718, -23.6999863]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 56,
+        "DSC_LOGRADOURO": "Rua Giussepe Lorenzini",
+        "BAIRRO": "Jardim Las Vegas",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sábado",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 24,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 52
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21e1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.52236145, -23.69457229],
+          [-46.52137789, -23.69399348]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 55,
+        "DSC_LOGRADOURO": "Rua Rolandia",
+        "BAIRRO": "Jardim Alvorada",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sábado",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 14,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 53
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21e0",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.49464207, -23.66834081],
+          [-46.49383099, -23.66738962]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 54,
+        "DSC_LOGRADOURO": "Rua Fernando Pessoa",
+        "BAIRRO": "Parque Marajoara",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sábado",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 17,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 73
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21df",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.54473044, -23.67421472],
+          [-46.54517474, -23.67394478],
+          [-46.54557531, -23.67361584],
+          [-46.54575105, -23.67355861],
+          [-46.5466053, -23.67339157]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 50,
+        "DSC_LOGRADOURO": "Rua Senador Queirós",
+        "BAIRRO": "Vila Floresta",
+        "DSC_OBSERVACAO": "Abrange divisa com o bairro Vila Scarpelli",
+        "DSC_DIA": "Sábado",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 61,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 38
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21de",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.50922658, -23.62935946],
+          [-46.50896212, -23.63011498],
+          [-46.50992244, -23.63111269]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 52,
+        "DSC_LOGRADOURO": "Rua Angola",
+        "BAIRRO": "Parque Oratório",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sábado",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 56,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21dd",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.54943001, -23.64145089],
+          [-46.54794476, -23.64390682]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 51,
+        "DSC_LOGRADOURO": "Rua Simão Jorge",
+        "BAIRRO": "Campestre",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sábado",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 74,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 24
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21dc",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.49703432, -23.64576024],
+          [-46.49714508, -23.6462569]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 74,
+        "DSC_LOGRADOURO": "Rua Constanti Castelani",
+        "BAIRRO": "Jardim Rina",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sábado",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 56,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21db",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.51988503, -23.63927685],
+          [-46.52310286, -23.63892526]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 49,
+        "DSC_LOGRADOURO": "Av. Brasil",
+        "BAIRRO": "Parque das Nações",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sábado",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 81,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21da",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.51442059, -23.62507342],
+          [-46.51540915, -23.62699314]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 48,
+        "DSC_LOGRADOURO": "Rua Cubatão",
+        "BAIRRO": "Vila Lucinda",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sábado",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h30",
+        "QTD_BARRACAS": 50,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21d9",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.52303085, -23.68656318],
+          [-46.52259236, -23.68734289],
+          [-46.52266048, -23.68798489],
+          [-46.52279849, -23.68876591],
+          [-46.52376692, -23.68920345]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 36,
+        "DSC_LOGRADOURO": "Rua Bauru",
+        "BAIRRO": "Vila Linda",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sexta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 63,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 54
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21d8",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.5102115, -23.64745404],
+          [-46.51013307, -23.64598129],
+          [-46.51009292, -23.64583291],
+          [-46.50999854, -23.64564964],
+          [-46.50986579, -23.64547382]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 39,
+        "DSC_LOGRADOURO": "Av. André Ramalho",
+        "BAIRRO": "Parque João Ramalho",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sexta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 71,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 19
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21d7",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.52236551, -23.66122095],
+          [-46.52189683, -23.66135129],
+          [-46.52135714, -23.66124482],
+          [-46.52147717, -23.66080355],
+          [-46.52150976, -23.66067051]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 37,
+        "DSC_LOGRADOURO": "Rua Alcides de Queirós",
+        "BAIRRO": "Casa Branca",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sexta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 39,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 47
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21d6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.53563789, -23.68733215],
+          [-46.53524857, -23.68638079]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 42,
+        "DSC_LOGRADOURO": "Rua Osvaldo Cruz",
+        "BAIRRO": "Jardim Stella",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sexta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 20,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 43
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21d5",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.4969428, -23.63864809],
+          [-46.49309785, -23.63839149]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 43,
+        "DSC_LOGRADOURO": "Rua Baia Blanca",
+        "BAIRRO": "Parque Novo Oratório",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sexta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 74,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21d4",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.55865799, -23.65629015],
+          [-46.55790513, -23.65652087]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 40,
+        "DSC_LOGRADOURO": "Rua Lauro Muller",
+        "BAIRRO": "Vila Sacadura Cabral",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sexta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 18,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 28
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21d3",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.52529349, -23.62271174],
+          [-46.5266613, -23.6252982],
+          [-46.52736043, -23.6265771]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 38,
+        "DSC_LOGRADOURO": "Rua Boa Vista",
+        "BAIRRO": "Vila Camilópolis",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sexta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 93,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21d2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.49900789, -23.68951572],
+          [-46.49911998, -23.68720518]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 41,
+        "DSC_LOGRADOURO": "Av. Queiroz Filho",
+        "BAIRRO": "Vila Guaraciaba",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sexta-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 64,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 83
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21d1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.55713146, -23.65207034],
+          [-46.55704426, -23.65206549],
+          [-46.55684996, -23.65204163],
+          [-46.55649427, -23.65200086],
+          [-46.5561466, -23.65195886]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 6,
+        "DSC_LOGRADOURO": "Rua Virgílio Dicico",
+        "BAIRRO": "Vila Palmares",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Terça-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 44,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 26
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21d0",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.53890077, -23.68445338],
+          [-46.53860478, -23.68437222],
+          [-46.53779749, -23.68411823],
+          [-46.53683507, -23.68381403]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 2,
+        "DSC_LOGRADOURO": "Rua Carneiro de Campos",
+        "BAIRRO": "Jardim Stella",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Terça-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 43,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 43
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21cf",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.54009009, -23.67433172],
+          [-46.54012007, -23.67492745],
+          [-46.54013112, -23.67521795],
+          [-46.54015484, -23.6753987],
+          [-46.54017376, -23.67551496],
+          [-46.54024735, -23.6756712],
+          [-46.54033249, -23.67587243]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 1,
+        "DSC_LOGRADOURO": "Av. Higienópolis",
+        "BAIRRO": "Pinheirinho",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Terça-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 49,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 41
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21ce",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.4960759, -23.67666521],
+          [-46.4948223, -23.67650098]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 11,
+        "DSC_LOGRADOURO": "Rua Sgto. Silvio D. Rollemback",
+        "BAIRRO": "Centreville",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Terça-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 28,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 84
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21cd",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.50330434, -23.64314617],
+          [-46.50283093, -23.64216301],
+          [-46.50262271, -23.64173495],
+          [-46.50246955, -23.64140527]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 5,
+        "DSC_LOGRADOURO": "Rua Erechim",
+        "BAIRRO": "Parque Erasmo Assunção",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Terça-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 66,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 18
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21cc",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.51812145, -23.70055356],
+          [-46.51797988, -23.69915068]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 10,
+        "DSC_LOGRADOURO": "Rua do Arouche",
+        "BAIRRO": "Jardim do Estádio",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Terça-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 50,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 63
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21cb",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.54563089, -23.63935192],
+          [-46.54703936, -23.63706222]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 3,
+        "DSC_LOGRADOURO": "Rua Figueiras",
+        "BAIRRO": "Campestre",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Terça-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 78,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 24
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21ca",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.53047618, -23.62020769],
+          [-46.53026713, -23.62025391]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 7,
+        "DSC_LOGRADOURO": "Rua Rio Claro",
+        "BAIRRO": "Vila Camilópolis",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Terça-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 3,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21c9",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.52070344, -23.67034621],
+          [-46.52067549, -23.67044206],
+          [-46.52063551, -23.67057339],
+          [-46.52060176, -23.6711548],
+          [-46.52057405, -23.67193663]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 4,
+        "DSC_LOGRADOURO": "Rua Manaus",
+        "BAIRRO": "Vila Alzira",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Terça-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 44,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 48
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21c8",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.516973, -23.64736233],
+          [-46.51840303, -23.64675999]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 8,
+        "DSC_LOGRADOURO": "Rua Almerim",
+        "BAIRRO": "Vila Curuçá",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Terça-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 45,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 16
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21c7",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.52739618, -23.69222745],
+          [-46.52794483, -23.69160096]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 9,
+        "DSC_LOGRADOURO": "Rua Carlos Gonçalves",
+        "BAIRRO": "Jardim Cristiane",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Terça-Feira",
+        "DSC_PERIODO": "Diurno",
+        "DSC_HORARIO": "8h às 12h",
+        "DSC_HORARIO_INTERDICAO": "6h às 14h",
+        "QTD_BARRACAS": 28,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 49
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21c6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.55283692, -23.65734506],
+          [-46.55263351, -23.65731903],
+          [-46.5525378, -23.65729754],
+          [-46.55246652, -23.65728142],
+          [-46.55239311, -23.65725596],
+          [-46.55224605, -23.65718634],
+          [-46.55199839, -23.65702419]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 24,
+        "DSC_LOGRADOURO": "Rua Jacarandá Branco",
+        "BAIRRO": "Vila Aquilino",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quarta-Feira",
+        "DSC_PERIODO": "Noturno",
+        "DSC_HORARIO": "17h às 20h",
+        "DSC_HORARIO_INTERDICAO": "16h às 21h",
+        "QTD_BARRACAS": 21,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 27
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21c5",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.50314041, -23.65188638],
+          [-46.50374678, -23.6516235],
+          [-46.50375047, -23.65162261]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 72,
+        "DSC_LOGRADOURO": "Av. Guaratinguetá",
+        "BAIRRO": "Jardim Alzira Franco",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Quarta-Feira",
+        "DSC_PERIODO": "Noturno",
+        "DSC_HORARIO": "17h às 20h",
+        "DSC_HORARIO_INTERDICAO": "16h às 21h",
+        "QTD_BARRACAS": 20,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 21
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21c4",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.50158875, -23.6485164],
+          [-46.50148753, -23.6475031]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 44,
+        "DSC_LOGRADOURO": "Rua Avai",
+        "BAIRRO": "Parque João Ramalho",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Sexta-Feira",
+        "DSC_PERIODO": "Noturno",
+        "DSC_HORARIO": "17h às 20h",
+        "DSC_HORARIO_INTERDICAO": "16h às 21h",
+        "QTD_BARRACAS": 17,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 19
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L_402DDF74.fid--1a4835b9_1a223d5d51e_-21c3",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.51052255, -23.71482947],
+          [-46.50946733, -23.7152278]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID": 12,
+        "DSC_LOGRADOURO": "Rua Por do Sol",
+        "BAIRRO": "Cata Preta",
+        "DSC_OBSERVACAO": null,
+        "DSC_DIA": "Terça-Feira",
+        "DSC_PERIODO": "Noturno",
+        "DSC_HORARIO": "17h às 20h",
+        "DSC_HORARIO_INTERDICAO": "16h às 21h",
+        "QTD_BARRACAS": 24,
+        "DSC_SITE": "https://www.craisa.com.br/feiras-livres/",
+        "DSC_ARQUIVO": "craisa/feiras_livres/relacao_feiras_livres.xls",
+        "COD_BAIRRO": 72
+      }
+    }
+  ],
+  "totalFeatures": 70,
+  "numberMatched": 70,
+  "numberReturned": 70,
+  "timeStamp": "2026-11-28T20:30:53.805Z",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:EPSG::4326" }
+  }
+}

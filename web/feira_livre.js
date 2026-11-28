@@ -9,7 +9,7 @@ const MAPTILER_API_KEY = "auHi8tQJGZuSo0I0DjdX";
 const MAPTILER_STYLE_URL = `https://api.maptiler.com/maps/01a0eaed-547f-7e52-a4b5-94650be7ecfd/style.json?key=${MAPTILER_API_KEY}`;
 const MARKER_ICON_BASE_URL =
   "https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-";
-const GEOSAMPA_URL = "https://novogeosampa.prefeitura.sp.gov.br/";
+const GIS_CITY_URL = "https://siga.santoandre.sp.gov.br/";
 const ORS_DIRECTIONS_URL = "https://api.heigit.org/openrouteservice/v2/directions/foot-walking";
 const GOOGLE_MAPS_URL = "https://www.google.com/maps/dir/";
 const GOOGLE_MAPS_SEARCH_URL = "https://www.google.com/maps/search/";
@@ -17,8 +17,13 @@ const APP_URL = "https://brunocaimar.github.io/feiralivresantoandre/";
 const GEOJSON_MUNICIPIO_URL = "data/municipio_sao_paulo.geojson";
 const GEOJSON_FEIRA_LIVRE_URL = "data/equipamento_feira_livre.geojson";
 const SVG_NAMESPACE_URL = "http://www.w3.org/2000/svg";
-const SAO_PAULO_CENTER = [-46.6333, -23.5505];
+const CITY_CENTER = [-46.530681, -23.657265 ]; // Santo André center
 const TOLERANCIA_LOCALIZACAO_KILOMETROS = 3;
+
+const nome_equipamento = "BAIRRO";
+const dia_equipamento = "DSC_DIA";
+const endereco_equipamento = "DSC_LOGRADOURO";
+const qtd_equipamento = "QTD_BARRACAS";
 
 let userLocation = null;
 let localizacaoForaMunicipio = false;
@@ -28,7 +33,7 @@ let routeRequestController = null;
 const map = new maplibregl.Map({
   container: "map",
   style: MAPTILER_STYLE_URL,
-  center: SAO_PAULO_CENTER,
+  center: CITY_CENTER,
   zoom: 11,
   attributionControl: false,
 });
@@ -59,7 +64,7 @@ map.addControl(scale);
 map.addControl(
   new maplibregl.AttributionControl({
     compact: true,
-    customAttribution: `© <a href='${GEOSAMPA_URL}' target='_blank'>GEOSAMPA - CC-BY-SA - 2026</a>`,
+    customAttribution: `© <a href='${GIS_CITY_URL}' target='_blank'>Prefeitura Municipal de Santo André - SP</a>`,
   }),
 );
 
@@ -258,7 +263,7 @@ map.on("load", async () => {
 
       "icon-image": [
         "match",
-        ["get", "tx_dia_funcionamento"],
+        ["get", dia_equipamento],
         "DOMINGO",
         "icon-red",
         "SABADO",
@@ -277,7 +282,7 @@ map.on("load", async () => {
       "icon-allow-overlap": true,
       "icon-anchor": "bottom",
 
-      "text-field": "{tx_dia_funcionamento} - {nm_equipamento}",
+      "text-field": "{"+dia_equipamento+"} - {"+nome_equipamento+"}",
       "text-size": 12,
       "text-offset": [0, 0.5],
       "text-anchor": "top",
@@ -327,7 +332,7 @@ function startGeolocation() {
         "⚠️ Atenção: Fora do limite do município de Santo André",
         "Sua localização está fora da área do município de Santo André. O mapa será carregado no centro do município e você poderá visualizar as feiras livres.",
       );
-      map.easeTo({ center: SAO_PAULO_CENTER, zoom: 11 });
+      map.easeTo({ center: CITY_CENTER, zoom: 11 });
       return;
     }
 
@@ -350,10 +355,7 @@ function obterFeatureSelecionada(item) {
 
   if (
     !feature ||
-    !Array.isArray(coordinates) ||
-    coordinates.length < 2 ||
-    !Number.isFinite(coordinates[0]) ||
-    !Number.isFinite(coordinates[1])
+    !Array.isArray(coordinates)
   ) {
     return null;
   }
@@ -516,11 +518,11 @@ function setupInteractions() {
         : "Selecionar todos";
 
     if (checkedDays.length === 0) {
-      map.setFilter("feira-livre-layer", ["==", "tx_dia_funcionamento", "NONE"]);
+      map.setFilter("feira-livre-layer", ["==", dia_equipamento, "NONE"]);
     } else {
       map.setFilter("feira-livre-layer", [
         "match",
-        ["get", "tx_dia_funcionamento"],
+        ["get", dia_equipamento],
         checkedDays,
         true,
         false,
@@ -557,8 +559,12 @@ function setupInteractions() {
   });
 
   updateMapFilter();
+  
+  function obter_horario_funcionamento_santo_andre(properties) {
+    return properties.DSC_HORARIO;
+  }
 
-  function obter_horario_funcionamento(properties) {
+  function obter_horario_funcionamento_sampa(properties) {
     const categoria = properties.cd_tipo_categoria;
     if (typeof categoria !== "string" || categoria.trim() === "") return null;
 
@@ -571,9 +577,12 @@ function setupInteractions() {
     }
     return null;
   }
+  
+  const obter_horario_funcionamento = obter_horario_funcionamento_santo_andre;
 
   map.on("click", "feira-livre-layer", async (e) => {
     const feature = obterFeatureSelecionada(e);
+    console.debug('feira-selecionada', e, feature);
     if (!feature) {
       console.warn("Não foi possível obter os dados da feira selecionada.");
       showModal(
@@ -587,25 +596,25 @@ function setupInteractions() {
       feature.properties && typeof feature.properties === "object"
         ? feature.properties
         : {};
-    const targetCoords = feature.geometry.coordinates.slice();
+    const targetCoords = feature.geometry.coordinates[0].slice();
     routeRequestController?.abort();
     routeRequestController = null;
 
-    const titulo = obterValorPropriedade(properties, "nm_equipamento", "Feira livre");
+    const titulo = obterValorPropriedade(properties, nome_equipamento, "Feira livre");
     const feiraDia = obterValorPropriedade(
       properties,
-      "tx_dia_funcionamento",
+      dia_equipamento,
       "Dia não informado",
     );
     const feiraHorario = obter_horario_funcionamento(properties) || "Não informado";
     const feiraEndereco = obterValorPropriedade(
       properties,
-      "tx_endereco_equipamento",
+      endereco_equipamento,
       "Sem endereço.",
     );
     const feiraQuantidade = obterValorPropriedade(
       properties,
-      "qt_equipamento",
+      qtd_equipamento,
       "Não informada",
     );
 
@@ -750,15 +759,15 @@ function setupInteractions() {
     if (!feature) return;
 
     map.getCanvas().style.cursor = "pointer";
-    const coordinates = feature.geometry.coordinates.slice();
+    const coordinates = feature.geometry.coordinates[0].slice();
     const properties =
       feature.properties && typeof feature.properties === "object"
         ? feature.properties
         : {};
     const endereco = escaparHtml(
-      obterValorPropriedade(properties, "tx_endereco_equipamento", "Sem endereço."),
+      obterValorPropriedade(properties, endereco_equipamento, "Sem endereço."),
     ).replaceAll(" ", "&nbsp;");
-    const title = `<strong>${escaparHtml(obterValorPropriedade(properties, "tx_dia_funcionamento", "Dia não informado"))} - ${escaparHtml(obterValorPropriedade(properties, "nm_equipamento", "Feira livre"))}</strong><br>${endereco}<br>Barracas: ${escaparHtml(obterValorPropriedade(properties, "qt_equipamento", "Não informada"))}`;
+    const title = `<strong>${escaparHtml(obterValorPropriedade(properties, dia_equipamento, "Dia não informado"))} - ${escaparHtml(obterValorPropriedade(properties, nome_equipamento, "Feira livre"))}</strong><br>${endereco}<br>Barracas: ${escaparHtml(obterValorPropriedade(properties, qtd_equipamento, "Não informada"))}`;
     while (Math.abs(e.lngLat.lng - coordinates[0]) > 180) {
       coordinates[0] += e.lngLat.lng > coordinates[0] ? 360 : -360;
     }
