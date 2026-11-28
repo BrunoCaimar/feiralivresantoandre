@@ -2,6 +2,8 @@
 
 Aplicação web para visualizar a localização das feiras livres na cidade de Santo André.
 
+Adaptado do Feira Livre Sampa - <https://https://github.com/BrunoCaimar/feiralivresampa>
+
 ## Funcionalidades
 
 - Mapa interativo com os pontos das feiras livres.
@@ -145,8 +147,3 @@ termos e obrigações completos.
 O [GitHub Copilot](https://github.com/features/copilot), ferramenta de IA
 generativa, foi utilizado como assistente durante o desenvolvimento desta aplicação.
 
-## Desenvolvido por
-
-Bruno Caimar, como parte do curso de Especialização em Tecnologia da
-Informação da [Universidade Federal do ABC (UFABC)](https://www.ufabc.edu.br/)
-— novembro de 2026.
