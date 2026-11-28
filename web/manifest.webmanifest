@@ -1,0 +1,44 @@
+{
+  "id": "./",
+  "name": "Feira Livre Santo André",
+  "short_name": "Feira Livre Santo André",
+  "description": "Encontre feiras livres na cidade de Santo André.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f2e8",
+  "theme_color": "#d3d3d3",
+  "icons": [
+    {
+      "src": "images/pwa-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/pwa-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/pwa-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "images/pwa-screenshot-mobile.png",
+      "sizes": "320x640",
+      "type": "image/png"
+    },
+    {
+      "src": "images/pwa-screenshot-desktop.png",
+      "sizes": "834x521",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ]
+}

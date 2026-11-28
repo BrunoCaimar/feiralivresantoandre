@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Santo André - Onde tem feira livre?</title>
+    <meta
+      name="description"
+      content="Encontre feiras livres na cidade de Santo André, consulte os dias de funcionamento e veja informações sobre cada feira. Dados obtidos diretamente do portal GeoSampa da Prefeitura de Santo André."
+    />
+    <link rel="icon" type="image/png" href="images/pwa-192.png" />
+    <link rel="apple-touch-icon" href="images/pwa-192.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="theme-color" content="#d3d3d3" />
+
+    <link
+      href="https://unpkg.com/maplibre-gl@6.16.0/dist/maplibre-gl.css"
+      rel="stylesheet"
+    />
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header id="title">
+      <button
+        id="menu-button"
+        type="button"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+      <h1>Santo André - Onde tem feira livre?</h1>
+      <nav id="menu" aria-label="Menu principal" hidden>
+        <button
+          id="menu-legend-toggle"
+          class="menu-item"
+          type="button"
+          aria-controls="legend"
+          aria-pressed="false"
+        >
+          <svg
+            class="menu-icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+          >
+            <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg>
+          <span id="menu-legend-label">Exibir legenda</span>
+        </button>
+        <button id="menu-about" class="menu-item" type="button">
+          <svg
+            class="menu-icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+          >
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 11v5m0-8h.01" />
+          </svg>
+          <span>Sobre</span>
+        </button>
+        <a
+          class="menu-item"
+          href="https://github.com/BrunoCaimar/feiralivresantoandre"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            class="menu-icon"
+            src="https://github.githubassets.com/favicons/favicon.svg"
+            alt=""
+            aria-hidden="true"
+          />
+          <span>Faça um fork no GitHub</span>
+        </a>
+      </nav>
+    </header>
+    <main>
+      <div
+        id="map"
+        role="application"
+        aria-label="Mapa interativo das feiras livres de Santo André"
+      ></div>
+
+      <div id="legend" hidden>
+        <h2>Dia da semana</h2>
+
+        <div
+          id="weekday-filters"
+          role="group"
+          aria-label="Filtrar feiras por dia da semana"
+        >
+          <button
+            class="legend-item"
+            data-day="DOMINGO"
+            type="button"
+            aria-pressed="true"
+          >
+            <span class="legend-color" aria-hidden="true"></span>Domingo
+          </button>
+          <button
+            class="legend-item"
+            data-day="TERCA-FEIRA"
+            type="button"
+            aria-pressed="true"
+          >
+            <span class="legend-color" aria-hidden="true"></span>Terça-feira
+          </button>
+          <button
+            class="legend-item"
+            data-day="QUARTA-FEIRA"
+            type="button"
+            aria-pressed="true"
+          >
+            <span class="legend-color" aria-hidden="true"></span>Quarta-feira
+          </button>
+          <button
+            class="legend-item"
+            data-day="QUINTA-FEIRA"
+            type="button"
+            aria-pressed="true"
+          >
+            <span class="legend-color" aria-hidden="true"></span>Quinta-feira
+          </button>
+          <button
+            class="legend-item"
+            data-day="SEXTA-FEIRA"
+            type="button"
+            aria-pressed="true"
+          >
+            <span class="legend-color" aria-hidden="true"></span>Sexta-feira
+          </button>
+          <button
+            class="legend-item"
+            data-day="SABADO"
+            type="button"
+            aria-pressed="true"
+          >
+            <span class="legend-color" aria-hidden="true"></span>Sábado
+          </button>
+        </div>
+        <button id="legend-select-all" type="button">
+          <svg
+            class="legend-select-all-icon"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 24 24"
+          >
+            <path d="m3 7 2 2 4-4M3 17l2 2 4-4M12 7h9M12 17h9" />
+          </svg>
+          <span id="legend-select-all-label">Desmarcar todos</span>
+        </button>
+      </div>
+    </main>
+
+    <dialog
+      id="event-dialog"
+      aria-labelledby="dialog-title"
+      aria-describedby="dialog-description"
+    >
+      <button id="close-dialog" class="dialog-close" type="button" aria-label="Fechar">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+          <path d="m6 6 12 12M18 6 6 18" />
+        </svg>
+      </button>
+      <h2 id="dialog-title">Feira Livre</h2>
+      <p id="dialog-description"></p>
+    </dialog>
+
+    <dialog
+      id="about-dialog"
+      aria-labelledby="about-title"
+      aria-describedby="about-description"
+    >
+      <button id="close-about-dialog" class="dialog-close" type="button" aria-label="Fechar">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+          <path d="m6 6 12 12M18 6 6 18" />
+        </svg>
+      </button>
+      <h2 id="about-title">Sobre</h2>
+      <p id="about-description">
+        Aplicação web com mapa interativo das feiras livres de Santo André.
+      </p>
+      <p>
+        Esta aplicação utiliza os dados abertos das feiras livres disponibilizados pelo
+        <a
+          href="https://novogeosampa.prefeitura.sp.gov.br/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GeoSampa</a
+        >, 
+        da Prefeitura de Santo André, sob a licença
+        <a
+          href="https://creativecommons.org/licenses/by-sa/4.0/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >CC BY-SA 4.0</a
+        >.
+      </p>
+      <p>
+        Desenvolvido por
+        <a
+          href="https://github.com/BrunoCaimar/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Bruno Caimar</a
+        >.
+      </p>
+      <p id="about-version"></p>
+    </dialog>
+
+    <script type="module" src="feira_livre.js"></script>
+  </body>
+</html>
