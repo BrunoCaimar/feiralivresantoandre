@@ -146,4 +146,3 @@ termos e obrigações completos.
 
 O [GitHub Copilot](https://github.com/features/copilot), ferramenta de IA
 generativa, foi utilizado como assistente durante o desenvolvimento desta aplicação.
-

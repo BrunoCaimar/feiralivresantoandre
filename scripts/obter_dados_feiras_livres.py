@@ -12,15 +12,16 @@ from config import (
     nome_arquivo_saida,
     output_srid_wgs84,
     pasta_destino_saida,
-    url_geosampa_geoserver,
+    url_source_geoserver,
 )
 
 PROPRIEDADES_UTILIZADAS = (
-    "cd_tipo_categoria",
-    "nm_equipamento",
-    "qt_equipamento",
-    "tx_dia_funcionamento",
-    "tx_endereco_equipamento",
+    "BAIRRO",
+    "DSC_DIA",
+    "DSC_HORARIO",
+    "DSC_LOGRADOURO",
+    "DSC_PERIODO",
+    "QTD_BARRACAS",
 )
 
 logging.basicConfig(
@@ -31,7 +32,7 @@ logging.basicConfig(
 
 
 def obter_dados_feiras_livres():
-    url_get = url_geosampa_geoserver
+    url_get = url_source_geoserver
     params = {
         "service": "WFS",
         "version": "1.1.0",
@@ -68,13 +69,16 @@ def obter_dados_feiras_livres():
         properties = feature.get("properties")
         if not isinstance(properties, dict):
             raise ValueError(
-                "Uma feição retornada pelo GeoSampa não tem propriedades válidas."
+                "Uma feição retornada pelo source não tem propriedades válidas."
             )
         feature["properties"] = {
             name: properties[name]
             for name in PROPRIEDADES_UTILIZADAS
             if name in properties
         }
+        dia = feature["properties"].get("DSC_DIA")
+        if dia is not None:
+            feature["properties"]["DSC_DIA"] = str(dia).upper()
 
     logging.info(f"Quantidade de feiras existentes: {len(json_data['features'])}")
 

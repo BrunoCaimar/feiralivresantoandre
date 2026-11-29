@@ -266,7 +266,7 @@ map.on("load", async () => {
         ["get", dia_equipamento],
         "DOMINGO",
         "icon-red",
-        "SABADO",
+        "SÁBADO",
         "icon-blue",
         "SEXTA-FEIRA",
         "icon-green",

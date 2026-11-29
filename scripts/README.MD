@@ -53,9 +53,9 @@ O script mantém apenas as propriedades usadas pela aplicação e grava o GeoJSO
 
 O arquivo `config.py` centraliza os valores utilizados pelo script de obtenção dos dados:
 
-- `url_geosampa_download`: endereço do serviço de download da fonte, que
+- `url_source_download`: endereço do serviço de download da fonte, que
   recebe a requisição HTTP.
-- `url_geosampa_geoserver`: endereço do serviço usado na solicitação WFS.
+- `url_source_geoserver`: endereço do serviço usado na solicitação WFS.
 - `feira_livre_layer_id`: identificador da camada de feiras livres na fonte.
 - `output_srid_wgs84`: sistema de coordenadas solicitado; atualmente `EPSG:4326`
   (WGS84).
