@@ -47,7 +47,7 @@ geográfica.
 - **MapTiler:** estilo e mapas de base.
 - **OpenRouteService:** cálculo de trajetos a pé.
 - **Google Maps:** abertura de rotas externas.
-- **CRAI-SA:** fonte dos dados das feiras livres.
+- **CRAISA Santo André:** fonte dos dados das feiras livres.
 - **unpkg:** distribuição do MapLibre GL JS e de seus estilos.
 - **GitHub:** repositório, favicon e imagens de marcadores carregados externamente.
 
@@ -90,11 +90,3 @@ Confira a formatação sem modificar os arquivos:
 npm run format:check
 ```
 
-## TO DO
-
-- Responsividade - checar com co-piloto
-- Versão - Melhorar
-- Pensar se um aviso antes de usar a localização é uma boa estratégia
-- Easter egg
-- QR Code - Como usar?
-- Duas feiras no mesmo ponto - tratar

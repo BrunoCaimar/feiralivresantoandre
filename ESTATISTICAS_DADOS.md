@@ -7,7 +7,7 @@ recalculados quando ele for atualizado.
 
 ## Referência
 
-- **Fonte:** [CRAI-SA](https://www.craisa.com.br/feiras-livres/), Prefeitura
+- **Fonte:** [CRAISA - Santo André](https://www.craisa.com.br/feiras-livres/), Prefeitura
   de Santo André.
 - **Sistema de coordenadas:** WGS 84 (EPSG:4326).
 - **Licença dos dados das feiras:** verificar as condições de uso da fonte.

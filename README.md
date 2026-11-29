@@ -2,7 +2,7 @@
 
 Aplicação web para visualizar a localização das feiras livres na cidade de Santo André.
 
-Adaptado do Feira Livre Sampa - <https://https://github.com/BrunoCaimar/feiralivresampa>
+Adaptado do Feira Livre Sampa - <https://github.com/BrunoCaimar/feiralivresampa>
 
 ## Funcionalidades
 

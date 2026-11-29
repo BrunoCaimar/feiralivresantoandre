@@ -17,7 +17,7 @@ const APP_URL = "https://brunocaimar.github.io/feiralivresantoandre/";
 const GEOJSON_MUNICIPIO_URL = "data/municipio_santo_andre.geojson";
 const GEOJSON_FEIRA_LIVRE_URL = "data/equipamento_feira_livre.geojson";
 const SVG_NAMESPACE_URL = "http://www.w3.org/2000/svg";
-const CITY_CENTER = [-46.530681, -23.657265 ]; // Santo André center
+const CITY_CENTER = [-46.530681, -23.657265 ]; // Santo André centro
 const TOLERANCIA_LOCALIZACAO_KILOMETROS = 3;
 
 const nome_equipamento = "BAIRRO";
@@ -561,7 +561,7 @@ function setupInteractions() {
   updateMapFilter();
   
   function obter_horario_funcionamento_santo_andre(properties) {
-    return properties.DSC_HORARIO;
+    return properties.DSC_HORARIO + "- " + properties.DSC_PERIODO;
   }
   
   const obter_horario_funcionamento = obter_horario_funcionamento_santo_andre;
