@@ -42,7 +42,7 @@ uv run ruff check .
 ### Obtendo os dados das feiras livres
 
 O script `obter_dados_feiras_livres.py` obtém os dados das feiras livres da
-[CRAI-SA](https://www.craisa.com.br/feiras-livres/), da Prefeitura de Santo
+[CRAISA Santo André](https://www.craisa.com.br/feiras-livres/), da Prefeitura de Santo
 André. Isso é feito por meio de uma requisição HTTP, solicitando apenas os dados
 de feiras livres no formato GeoJSON e no sistema de coordenadas WGS84.
 

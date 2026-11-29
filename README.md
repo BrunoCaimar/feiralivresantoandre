@@ -126,7 +126,7 @@ e condições de licença dos dados descritas abaixo.
 ## Dados e licenças
 
 Os dados das feiras livres são obtidos da
-[CRAI-SA](https://www.craisa.com.br/feiras-livres/), da Prefeitura do Município
+[CRAISA Santo André](https://www.craisa.com.br/feiras-livres/), da Prefeitura do Município
 de Santo André. As condições de uso da fonte devem ser consultadas diretamente
 no portal da CRAISA.
 
